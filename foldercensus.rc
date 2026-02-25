@@ -1,0 +1,8 @@
+/* FolderCensus resource script */
+#include <winresrc.h>
+
+/* Application icon */
+1 ICON "foldercensus.ico"
+
+/* Application manifest for visual styles + DPI awareness */
+2 RT_MANIFEST "foldercensus.manifest"

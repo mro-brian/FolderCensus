@@ -1,0 +1,10 @@
+# Build artifacts
+*.exe
+*.obj
+*.res
+*.zip
+
+# Editor / IDE
+*.suo
+*.user
+.vs/
